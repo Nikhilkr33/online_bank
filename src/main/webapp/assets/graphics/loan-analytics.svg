@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-label="Loan analytics illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c4f85"/>
+      <stop offset="100%" stop-color="#197d8f"/>
+    </linearGradient>
+    <linearGradient id="ok" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00dca6"/>
+      <stop offset="100%" stop-color="#8ff6d7"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="500" height="320" rx="24" fill="url(#bg)" stroke="#9adcff" stroke-width="3"/>
+  <rect x="54" y="56" width="412" height="230" rx="18" fill="#123960" stroke="#8ed7ff" stroke-width="2"/>
+  <rect x="84" y="86" width="140" height="14" rx="7" fill="#9fdfff"/>
+  <rect x="84" y="112" width="104" height="10" rx="5" fill="#78b8ef"/>
+  <rect x="84" y="246" width="42" height="28" rx="8" fill="#7cbff1"/>
+  <rect x="136" y="216" width="42" height="58" rx="8" fill="#7cbff1"/>
+  <rect x="188" y="182" width="42" height="92" rx="8" fill="#7cbff1"/>
+  <rect x="240" y="156" width="42" height="118" rx="8" fill="url(#ok)"/>
+  <rect x="292" y="198" width="42" height="76" rx="8" fill="#7cbff1"/>
+  <circle cx="370" cy="162" r="58" fill="#0f2f52" stroke="#8ed7ff" stroke-width="2"/>
+  <path d="M337 170l20 20 46-52" fill="none" stroke="#8ff6d7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
